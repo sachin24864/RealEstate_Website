@@ -18,7 +18,7 @@ const transporter = nodemailer.createTransport({
 export const sendPasswordResetEmail = async (to, newPassword) => {
     const mailOptions = {
         from: `"Naveen Associates" <${process.env.EMAIL_USER}>`,
-        to: 'rohits@naveenassociatesgroup.com',
+        to: 'naveenassociatessector102@gmail.com',
         subject: 'Your Password Has Been Reset',
         html: `
       <p>Hello,</p>
