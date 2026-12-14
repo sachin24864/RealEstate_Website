@@ -42,7 +42,7 @@ export const sendPasswordResetEmail = async (to, newPassword) => {
  * @param {object} userDetails - The details submitted from the contact form.
  */
 export const sendContactInquiry = async (userDetails) => {
-    const adminEmail = 'rohits@naveenassociatesgroup.com';
+    const adminEmail = 'naveenassociatessector102@gmail.com';
     const mailOptions = {
         from: `"Website Inquiry" <${process.env.EMAIL_USER}>`,
         to: adminEmail,
